@@ -336,7 +336,7 @@ If you're a bank, NGO, telecom, or local cooperative interested in providing the
 If you're a developer, designer, or cryptographer interested in working on the protocol, the client, or the server — the project is open to collaboration.
 
 ---
-
+|  |  |
 |---|---|
 | **Project** | Tahweel · تحويل |
 | **Contact** | arwa.t.khudair@gmail.com |
