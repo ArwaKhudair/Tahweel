@@ -21,7 +21,6 @@ A protocol that lets two phones complete a verifiable, non-repudiable transactio
 9. [Technology Stack](#9-technology-stack)
 10. [Roadmap](#10-roadmap)
 11. [Honest Limits](#11-honest-limits)
-12. [Next Steps](#12-next-steps)
 
 ---
 
@@ -318,22 +317,6 @@ Stated up front, because the caveats shape the rest of the system.
 - **A rooted phone could exfiltrate its own key.** An attacker could clone their wallet across devices to attempt double-spending. The offline cap bounds the damage; KYC binds the identity; the post-sync ledger settles accounts.
 - **It assumes occasional connectivity.** Tokens have a TTL. If every device in a region is offline for months, expired tokens stop being accepted. The system is designed for *intermittent* outages, not permanent isolation.
 - **It is not a cryptocurrency.** There's no blockchain, no mining, no decentralized consensus. The server is the source of truth — which is precisely what makes Tahweel auditable, regulable, and bankable.
-
----
-
-## 12. Next Steps
-
-**Payments that don't stop when the network does.**
-
-Tahweel is a buildable, deployable concept — cryptographic guarantees on the wire, dependable boring tech underneath, and a clear path from prototype to pilot. Designed in Gaza, for Gaza, and for anywhere the lights flicker.
-
-### For partners
-
-If you're a bank, NGO, telecom, or local cooperative interested in providing the deposit backing or the cash-in / cash-out network — we'd like to talk.
-
-### For builders
-
-If you're a developer, designer, or cryptographer interested in working on the protocol, the client, or the server — the project is open to collaboration.
 
 ---
 |  |  |
